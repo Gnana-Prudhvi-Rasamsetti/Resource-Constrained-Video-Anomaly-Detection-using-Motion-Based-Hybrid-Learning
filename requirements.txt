@@ -1,0 +1,19 @@
+
+# --- Core Libraries ---
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# --- Deep Learning & Computer Vision ---
+torch
+opencv-python
+
+# --- Experimentation & Visualization ---
+jupyterlab
+tqdm
+
+# --- Configuration & Utilities ---
+pyyaml
+joblib
