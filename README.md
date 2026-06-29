@@ -1,5 +1,5 @@
 
-# Real-Time Resource-Aware Video Anomaly Detection
+# Resource-Constrained Video Anomaly Detection using Motion-Based Hybrid Learning
 
 This project focuses on developing a lightweight, real-time video anomaly detection system using spatio-temporal modeling and hybrid learning approaches.
 
